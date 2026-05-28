@@ -1,0 +1,61 @@
+{
+    "Logistic_Regression": {
+        "best_params": {
+            "C": 10.0,
+            "solver": "liblinear"
+        },
+        "cv_roc_auc": 0.9210628542868241,
+        "test_metrics": {
+            "Accuracy": 0.8466666666666667,
+            "Precision": 0.7986577181208053,
+            "Recall": 0.6574585635359116,
+            "F1-Score": 0.7212121212121212,
+            "ROC-AUC": 0.9131845092894157
+        }
+    },
+    "Support_Vector_Machine": {
+        "best_params": {
+            "C": 1.0,
+            "gamma": "scale",
+            "kernel": "linear"
+        },
+        "cv_roc_auc": 0.9211073914345169,
+        "test_metrics": {
+            "Accuracy": 0.8383333333333334,
+            "Precision": 0.7876712328767124,
+            "Recall": 0.6353591160220995,
+            "F1-Score": 0.7033639143730887,
+            "ROC-AUC": 0.91294057147378
+        }
+    },
+    "Random_Forest": {
+        "best_params": {
+            "max_depth": 8,
+            "min_samples_split": 5,
+            "n_estimators": 50
+        },
+        "cv_roc_auc": 0.9011225835504518,
+        "test_metrics": {
+            "Accuracy": 0.825,
+            "Precision": 0.8114754098360656,
+            "Recall": 0.5469613259668509,
+            "F1-Score": 0.6534653465346535,
+            "ROC-AUC": 0.9009612468518835
+        }
+    },
+    "Gradient_Boosting": {
+        "best_params": {
+            "learning_rate": 0.1,
+            "max_depth": 3,
+            "n_estimators": 100
+        },
+        "cv_roc_auc": 0.9026962294355906,
+        "test_metrics": {
+            "Accuracy": 0.8383333333333334,
+            "Precision": 0.7763157894736842,
+            "Recall": 0.6519337016574586,
+            "F1-Score": 0.7087087087087087,
+            "ROC-AUC": 0.9017260248684714
+        }
+    }
+}
